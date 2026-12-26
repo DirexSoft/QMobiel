@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QMobile — Portal systemowy</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: #f3f5f8;
+      color: #18202a;
+      line-height: 1.5;
+    }
+
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header, section, footer {
+      background: #ffffff;
+      border: 1px solid #d9e0e8;
+      border-radius: 8px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+
+    h1, h2 {
+      margin: 0 0 8px;
+    }
+
+    .wap-banner {
+      background: #eef4ff;
+      border-color: #bfd4ff;
+    }
+
+    a {
+      color: #0b57d0;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul.clean {
+      list-style: none;
+      padding: 0;
+      margin: 8px 0 0;
+    }
+
+    ul.clean li {
+      margin: 6px 0;
+    }
+
+    .small {
+      font-size: 0.9rem;
+      color: #556273;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>QMobile</h1>
+      <p>Oficjalny portal mobilny dla urzadzen i oprogramowania QMobile oraz ekosystemu QN.</p>
+      <p class="small">
+        Korzystasz z przegladarki WAP na swoim urzadzeniu? Przejdz do wersji WML:
+        <a href="index.wml"><strong>index.wml (WAP 1.1)</strong></a>
+      </p>
+    </header>
+
+    <section class="wap-banner">
+      <h2>Wejscie z wbudowanego WAP WebBrowser</h2>
+      <p>
+        Jesli otwierasz strone bezposrednio w przegladarce WAP w systemie QN-OS / QMobile,
+        wskaz plik <code>index.wml</code> (z naglowkiem <code>text/vnd.wap.wml</code> na serwerze).
+      </p>
+    </section>
+
+    <section id="devices">
+      <h2>1. Urzadzenia</h2>
+      <ul class="clean">
+        <li><strong>MateL2</strong> — kompaktowe urzadzenie z ekranem dotykowym 2.8".</li>
+        <li><strong>MateL3</strong> — nastepna generacja kompaktowych urzadzen QMobile.</li>
+        <li><strong>MateDesktop1</strong> — przenosny pulpit multimedialny z duzym ekranem dotykowym.</li>
+      </ul>
+    </section>
+
+    <section id="apps">
+      <h2>2. Aplikacje i oprogramowanie</h2>
+      <p><strong>Aplikacje systemowe:</strong> File Manager, Music Player, Video Player, WAP Browser, Ustawienia.</p>
+      <p><strong>Format pakietow:</strong> Pakiety <strong>.IEC</strong> sa przeznaczone dla aplikacji QMobile. Instaluj tylko pakiety z zaufanych zrodel.</p>
+    </section>
+
+    <section id="firmware">
+      <h2>3. Centrum firmware</h2>
+      <ol>
+        <li>Sprawdz pelna nazwe plytki i rewizje sprzetu.</li>
+        <li>Uzyj zgodnej wersji <em>FlashFirmware</em>.</li>
+        <li>Zachowaj kopie obecnego firmware.</li>
+        <li>Nie odlaczaj zasilania podczas aktualizacji.</li>
+      </ol>
+      <p class="small">Oficjalne pliki beda dostepne po skonfigurowaniu serwera wydan QN.</p>
+    </section>
+
+    <section id="community">
+      <h2>4. QN Community i pomoc</h2>
+      <p>Dzialy: Rozwoj systemow, Aplikacje i gry, HTML i WML, Sprzet i sterowniki, Pomoc i pomysly.</p>
+      <p>Konto, czat i <strong>PhoneCall-ID</strong> wymagaja polaczenia z oficjalnym serwerem QN.</p>
+    </section>
+
+    <footer>
+      <p class="small">
+        QMobile &bull; QN-OS &bull; <a href="index.wml">Wersja WAP (index.wml)</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>

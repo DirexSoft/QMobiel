@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml">
+<wml>
+  <!-- QMobile WAP homepage - WML 1.1 for QMobile WAP Browser 2.0 -->
+
+  <card id="home" title="QMobile Start">
+    <p>
+      <h1>QMobile</h1>
+      <b>OFICJALNY PORTAL MOBILNY</b>
+    </p>
+    <hr/>
+    <p>Witamy w QMobile.</p>
+    <p>Systemy, aplikacje, aktualizacje i pomoc dla urzadzen QN.</p>
+    <hr/>
+    <p><b>MENU GLOWNE</b></p>
+    <p><a href="#devices">1. Urzadzenia</a></p>
+    <p><a href="#software">2. Aplikacje i oprogramowanie</a></p>
+    <p><a href="#firmware">3. Centrum firmware</a></p>
+    <p><a href="#community">4. QN Community</a></p>
+    <p><a href="#support">5. Pomoc techniczna</a></p>
+    <p><a href="#about">6. O QMobile</a></p>
+    <do type="accept" label="Menu"><go href="#menu"/></do>
+  </card>
+
+  <card id="menu" title="Menu QMobile">
+    <p><h2>Menu QMobile</h2></p>
+    <p>Wybierz sekcje portalu:</p>
+    <p><a href="#devices">Urzadzenia</a></p>
+    <p><a href="#software">Aplikacje i oprogramowanie</a></p>
+    <p><a href="#firmware">Centrum firmware</a></p>
+    <p><a href="#community">QN Community</a></p>
+    <p><a href="#support">Pomoc techniczna</a></p>
+    <p><a href="#about">O QMobile</a></p>
+    <do type="prev" label="Wstecz"><prev/></do>
+  </card>
+
+  <card id="devices" title="Urzadzenia QMobile">
+    <p><h2>Urzadzenia QMobile</h2></p>
+    <p><b>MateL2</b></p>
+    <p>Kompaktowe urzadzenie z ekranem dotykowym 2.8 cala.</p>
+    <hr/>
+    <p><b>MateL3</b></p>
+    <p>Nastepna generacja kompaktowych urzadzen QMobile.</p>
+    <hr/>
+    <p><b>MateDesktop1</b></p>
+    <p>Przenosny pulpit multimedialny z duzym ekranem dotykowym.</p>
+    <p><a href="#home">Powrot do strony glownej</a></p>
+    <do type="prev" label="Wstecz"><prev/></do>
+  </card>
+
+  <card id="software" title="Aplikacje QMobile">
+    <p><h2>Aplikacje i oprogramowanie</h2></p>
+    <p>Katalog oprogramowania QMobile.</p>
+    <p><b>Aplikacje systemowe</b></p>
+    <p>File Manager</p>
+    <p>Music Player</p>
+    <p>Video Player</p>
+    <p>WAP Browser</p>
+    <p>Ustawienia</p>
+    <hr/>
+    <p><b>Format aplikacji</b></p>
+    <p>Pakiety IEC sa przeznaczone dla aplikacji QMobile.</p>
+    <p>Instaluj tylko pakiety z zaufanych zrodel.</p>
+    <p><a href="#home">Powrot do strony glownej</a></p>
+    <do type="prev" label="Wstecz"><prev/></do>
+  </card>
+
+  <card id="firmware" title="Centrum firmware">
+    <p><h2>Centrum firmware</h2></p>
+    <p>Aktualizacje systemu i oprogramowania urzadzen.</p>
+    <hr/>
+    <p><b>Przed aktualizacja</b></p>
+    <p>Sprawdz pelna nazwe plytki i rewizje sprzetu.</p>
+    <p>Uzyj zgodnej wersji FlashFirmware.</p>
+    <p>Zachowaj kopie obecnego firmware.</p>
+    <p>Nie odlaczaj zasilania podczas aktualizacji.</p>
+    <hr/>
+    <p>Oficjalne pliki beda dostepne po skonfigurowaniu serwera wydan QN.</p>
+    <p><a href="#support">Zasady bezpiecznej aktualizacji</a></p>
+    <p><a href="#home">Powrot do strony glownej</a></p>
+    <do type="prev" label="Wstecz"><prev/></do>
+  </card>
+
+  <card id="community" title="QN Community">
+    <p><h2>QN Community</h2></p>
+    <p>Polacz sie ze spolecznoscia QMobile i QN-OS.</p>
+    <p><b>Dzialy spolecznosci</b></p>
+    <p>Rozwoj systemow</p>
+    <p>Aplikacje i gry</p>
+    <p>HTML i WML</p>
+    <p>Sprzet i sterowniki</p>
+    <p>Pomoc i pomysly</p>
+    <hr/>
+    <p>Konto, czat i PhoneCall-ID wymagaja polaczenia z oficjalnym serwerem QN.</p>
+    <p><a href="#home">Powrot do strony glownej</a></p>
+    <do type="prev" label="Wstecz"><prev/></do>
+  </card>
+
+  <card id="support" title="Pomoc techniczna">
+    <p><h2>Pomoc techniczna</h2></p>
+    <p><b>Szybka kontrola</b></p>
+    <p>1. Sprawdz polaczenie Wi-Fi.</p>
+    <p>2. Sprawdz model i rewizje plytki.</p>
+    <p>3. Dobierz firmware do urzadzenia.</p>
+    <p>4. Nie przerywaj instalacji firmware.</p>
+    <hr/>
+    <p><b>Przegladarka QMobile</b></p>
+    <p>Portal korzysta z kart WML 1.1 i podstawowych elementow nawigacji WML.</p>
+    <p><a href="#firmware">Centrum firmware</a></p>
+    <p><a href="#home">Powrot do strony glownej</a></p>
+    <do type="prev" label="Wstecz"><prev/></do>
+  </card>
+
+  <card id="about" title="O QMobile">
+    <p><h2>O QMobile</h2></p>
+    <p><b>QMobile</b></p>
+    <p>Projekt urzadzen i oprogramowania ekosystemu QN.</p>
+    <hr/>
+    <p><b>QN-OS</b></p>
+    <p>System operacyjny dla zgodnych urzadzen wbudowanych.</p>
+    <p><b>QN HTML Engine</b></p>
+    <p>Silnik renderowania stron obslugiwany przez firmware urzadzenia.</p>
+    <hr/>
+    <p>QMobile WAP Homepage - wydanie WML 1.1.</p>
+    <p><a href="#home">Powrot do strony glownej</a></p>
+    <do type="prev" label="Wstecz"><prev/></do>
+  </card>
+</wml>
